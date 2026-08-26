@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>e-commerce</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+    @theme {
+        --font-custom: 'Inter';
+    }
+    </style>
 </head>
 <body class="overflow-x-hidden">
     <nav class="flex justify-between items-start   h-40">
@@ -20,21 +28,21 @@
                 <div class=" mt-1 ml-2" >
                     <input type="text" placeholder="search" class="pl-6 m bg-[#f5f5f5] bg-[url('./Search.svg')] bg-no-repeat bg-[left_10px]  border border-black/10 w-90 h-12 rounded-lg">
                 </div>
-                <div class="flex flex-wrap ml-10">
-                    <ul class="flex gap-10">
+                <div class="flex flex-wrap ml-10 max-[1027px]:">
+                    <ul class="flex gap-10 max-[1027px]:gap-3">
                         <li><a href="#"><b>Home</b></a></li>
                         <li><a href="#">About</a></li>
                         <li><a href="#">contact Us</a></li>
                         <li><a href="#">Blog</a></li>
                 </ul>
                 </div>
-                <div class="flex gap-8 mr-30 ml-6">
+                <div class="flex gap-8 mr-30 ml-6 max-[1153px]:hidden">
                     <img src="./Top Section.svg" alt="">
                     <img src="./Cart.svg" alt="">
                     <img src="./User.svg" alt="">
                 </div>
             </div>
-            <div class="bg-[#2e2e2e] flex flex-wrap justify-evenly items-center  w-full h-12 mt-4 lg:w-screen  ">
+            <div class="bg-[#2e2e2e] flex flex-wrap justify-evenly items-center  w-full h-12 mt-4 lg:w-screen max-[1153px]:w-250 ">
                 <a href="#" class="flex text-[#909090]"><img src="./Phones2.svg" alt="" class="color-[#909090]"><p>Phones</p></a>
                 <a href="#" class="flex text-[#909090]"><img src="./Computers2.svg" alt=""><p>Computers</p></a>
                 <a href="#" class="flex text-[#909090]"><img src="./Gaming2.svg" alt=""><p>Smart Watches</p></a>
@@ -61,7 +69,7 @@
     <!--fin 1ere section-->
     <!--2e section-->
     <section class="flex flex-col md:flex-row  ">
-        <div class="flex-col flex border md:flex-col-reverse">
+        <div class="flex-col flex  md:flex-col-reverse">
             <div class="flex-col flex md:flex-row ">
                 <div class="h-120 bg-[#ededed] flex flex-col justify-center items-center border md:flex-row md:w-68 md:h-40 md:">
                     <div class="md:w-[30%]">
@@ -84,7 +92,7 @@
                 </div>
             </div>
             <div class=" flex">
-                <div class="h-120 flex flex-col justify-center items-center border md:flex md:flex-row md:w-full md:h-100 ">
+                <div class="h-120 flex flex-col justify-center items-center  md:flex md:flex-row md:w-full md:h-100 ">
                     <div class="md:w-[75%]">
                         <img src="./assets/images/PlayStation.svg" alt=""class="w-75 h-75 md:w-55 md:h-55 md:object-cover md:object-right">
                     </div>
@@ -96,14 +104,14 @@
                 </div>
             </div>
         </div>
-        <div class=" border flex-col bg-[#ededed] h-140 flex flex-col justify-center items-center md:flex md:flex-row-reverse md:justify-between  ">
-            <div class="border justify-end md:w-[30%]">
+        <div class="  flex-col bg-[#ededed] h-140 flex flex-col justify-center items-center md:flex md:flex-row-reverse md:justify-between  ">
+            <div class=" justify-end md:w-[30%]">
                 <img src="./assets/images/macbook.svg" alt=""class="w-75 h-75 md:w-55 md:h-55 md:w-full md:object-cover md:object-left">
             </div>
-            <div class="flex-col flex border md:w-full md:h-auto md:ml-6 ">
+            <div class="flex-col flex  md:w-full md:h-auto md:ml-6 ">
                 <p class="flex justify-center ">Macbook <b>Air</b></p>
                 <p class="text-[#909090] flex justify-center">The new 15‑inch MacBook Air makes room for more of what you love with a spacious Liquid Retina display.</p>
-                <div class="flex justify-center"><button class="border border-black w-80 h-15 rounded-[4px]  ">Shop Now</button></div>
+                <div class="flex justify-center"><button class="border border-black w-40 h-15 rounded-[4px]  ">Shop Now</button></div>
             </div>
             
         </div>
@@ -111,7 +119,7 @@
     <!--fin 2e section-->
     <!--3e section-->
     <section class="flex-col flex justify-center items-center gap-4 ">
-        <p class="mt-10 mb-7"> <b>Browse By Category</b></p>
+        <p class="mt-10 mb-7 font-Inter"> <b>Browse By Category</b></p>
         <div class="flex-col md:flex-row md:flex md:gap-4">
             <div class="flex gap-4">
                 <div class="flex flex-col bg-[#ededed] border rounded-[6px] border-black/10 w-30 h-30 justify-center items-center">
@@ -179,7 +187,7 @@
                     <img src="./assets/images/watch.svg" alt="">
                     <p class="">Apple Watch Series 9 GPS 41mm Starlight Aluminium Case</p>
                     <p><b>$399</b></p>
-                    <button class="bg-black border rounded-[6px] text-white w-40 h-10">Buy Now</button>
+                    <button class="bg-black border rounded-[6px] text-white w-40 h-10 ">Buy Now</button>
                 </div>
                 <div class="flex flex-col  flex-wrap w-50 h-90 justify-center items-center border border-black/10 rounded-[4px] bg-[#ededed] mt-9 ">
                     <div class="ml-25"><img src="./Top Section.svg" alt=""></div>
@@ -189,7 +197,6 @@
                     <button class="mt-7 bg-black border rounded-[6px] text-white w-40 h-10">Buy Now</button>
                 </div>
             </div>
-            
         </div>
         <div class="flex-col md:flex md:flex-row ml-5">
             <div class="flex gap-3  justify-center items-center">
@@ -214,7 +221,7 @@
                     <img src="./assets/images/airpods.svg" alt="">
                     <p class="">Galaxy Buds FE Graphite</p>
                     <p><b>$99.99</b></p>
-                    <button class="mt-5 bg-black border rounded-[6px] text-white w-40 h-10">Buy Now</button>
+                    <button class="mt-5 bg-black border rounded-[6px] text-white w-40 h-10 mt-3">Buy Now</button>
                 </div>
                 <div class="flex flex-col  flex-wrap w-50 h-90 justify-center items-center border border-black/10 rounded-[4px] bg-[#ededed] mt-6">
                     <div class="ml-25"><img src="./Top Section.svg" alt=""></div>
@@ -224,7 +231,6 @@
                     <button class="bg-black border rounded-[6px] text-white w-40 h-10">Buy Now</button>
                 </div>
             </div>
-            
         </div>
         <div class="flex-col md:flex md:flex-row mt-15">
             <div class="hidden md:block">
@@ -323,7 +329,7 @@
         <div class=" self-center">
             <p class="text-white">Big Summer <b>Sale</b></p>
             <p class="text-[#787878]">Commodo fames vitae vitae leo mauris <br>in. Eu consequat.</p>
-            <button class="w-40 h-10 border border-white rounded-[6px] text-white">Shop Now</button>
+            <button class="w-40 h-15 mt-3 border border-white rounded-[6px] text-white">Shop Now</button>
         </div>
         <div class="flex justify-between">
             <div class="max-md:w-[15%]">
